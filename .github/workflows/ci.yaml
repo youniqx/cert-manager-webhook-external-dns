@@ -36,7 +36,7 @@ jobs:
         with:
           # Helm >= 4.2.1 cannot install plugins from OCI registries:
           # https://github.com/helm/helm/issues/32247
-          version: v4.2.0
+          version: v4.3.3
 
       - name: Set up chart-testing
         uses: helm/chart-testing-action@6ec842c01de15ebb84c8627d2744a0c2f2755c9f # v2.8.0
